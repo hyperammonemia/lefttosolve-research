@@ -1,7 +1,1 @@
-﻿# Round 1 · mo-440895
-
-Codex verified Git 2.55.0, gh 2.106.0, Lean 4.36.0 and Lake. The authenticated account is hyperammonemia. C drive free space: 39.36 GiB.
-
-Created https://github.com/hyperammonemia/lefttosolve-research . Two fork requests to lefttosolve2/open-math-agents returned HTTP 500 and HTTP 502. Between attempts the destination repository returned 404. The two-error circuit breaker stopped this work order before cloning, dependency installation, leasing, Lean compilation or PR submission. There is no verifier verdict or upstream branch. Neither model reported exhausted quota.
-
-AGY to recheck upstream availability, the fork state and competing submissions, then issue one recovery order. Preserve the existing archive and reuse one checkout.
+﻿Round 1B · mo-440895. The fork became available after the initial HTTP errors. One sparse upstream clone is on main with a clean worktree. The pinned formal-conjectures commit is 9097e2f90e66d2f6244209cb1c07f7120d17ec53. Setup is downloading Lean 4.33.1. A temporary python3 launcher selects UTF-8 for the catalog. Step 0 returned zero open title matches and zero open rejections. No lease, compilation verdict or PR yet. Prior archive commit c59b208e9c0fa049b1cc9bc4bf887aea83b1db14. Free disk at checkpoint: 39.02 GiB. Next: finish setup and recheck the target before leasing.
