@@ -7,3 +7,5 @@ The Lean statement quantifies over positive dimensions. The two metric inequalit
 The pinned local checker accepted the translation for human review. Both pushes to the submission fork failed before a pull request could be opened. [Checked source](statement-snapshot.lean) · [Local verdict](verdict.json)
 
 The R01C attempt stopped at the Desk lease request after two HTTP 429 responses. [Submission handover](../../handovers/round-01c-handover.md)
+
+R01D received a batch lease. A GitHub blob write returned HTTP 502 and the executor released the lease before opening a PR. [R01D handover](../../handovers/round-01d-handover.md)
