@@ -1,18 +1,11 @@
-# R01B handover for mo-440895
+# R01C submission status for mo-440895
 
-The official check accepted the Lean statement. Upstream submission stopped after two failed ordinary pushes. There is no PR or remote submission branch. The desk acknowledged release of the lease with reason `other`.
+On 2026-12-01 at 19:06 UTC the targeted Desk lease request returned HTTP 429 twice. The second response identified queue_full. Execution stopped under the two-error rule. Neither request issued a lease. No release was due.
 
-| Check | Result |
-|---|---|
-| Dependency | formal-conjectures `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, Lean 4.33.1 |
-| Setup | The first dependency checkout hit line-ending differences. After repair, setup exited 0 and decompressed 8,690 files. |
-| Desk | Zero open rejections and zero matching open PRs before leasing. The named lease returned the formalization task with zero other workers. |
-| Official validation | `tools/oma.sh check mo-440895` exited 0. Verdict `accepted`. Human review of the translation remains pending. |
-| Upstream main inspected | `8d9089cb74863a8d1b31d548255b22e35d00ac63` lacked the statement. |
-| Fork base | `938111cf712f92d0396aaeb853f8318828eaf97d` after an inconclusive fork-sync response. |
-| Local batch branch | `oma/batch-20261201-185223-575e` |
-| Local commit | `8b8912de45d1d298fbb92d6e74f9857b23bf496d`. Its only change adds `statements/mo-440895.lean`. |
-| Push attempts | 2026-12-01 18:52:29 and 18:52:49 UTC. GitHub returned `remote rejected (Internal Server Error)` both times. Subsequent remote-ref and PR queries were empty. |
-| Recovery | The local branch preserves the exact submission commit. A later work order can recheck the fork, competition and lease before submission. |
+The pinned verdict was accepted. The statement had 1,245 bytes with LF endings and zero double quotes. SHA-256 was c2a66a815485a9e112a1cb64f65f9257cb95a0b990fe80b16dfe0831ad97d4e2 and the Git blob was b798af47b207a9f2839f7528589fb93a0e5dadc3. The checker was not rerun.
 
-The archived source is a byte-for-byte snapshot. The verdict preserves the checker fields except its run-specific log. [Problem record](../problems/mo-440895/README.md)
+The rejection queue reported zero entries. The problem was unformalized with zero live agents. Upstream PR search completed with zero matching open titles. Both default-branch file lookups returned 404.
+
+The fork main ref was 938111cf712f92d0396aaeb853f8318828eaf97d. R01B recorded base tree 72a6074b39e60f597598a484b433bdafc26f4432 and candidate tree e0bd22f288847b497e818abd80070aa3639ced3f. Git Data and Contents writes were never reached. No R01C submission commit, remote batch branch, PR, comparison results or CI checks exist for this attempt.
+
+The local submission checkout was on main at 67da1d24f06e4836200f305c24188df726da750c, ahead one and behind one relative to its tracking ref. The accepted statement was untracked. Tracked files had no changes. Free space was 27.96 GiB. Any future dispatch must recheck competition and Desk availability.

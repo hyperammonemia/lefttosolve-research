@@ -5,3 +5,5 @@ Piotr Hajłasz asks whether a bi-Lipschitz map on a closed Euclidean ball admits
 The Lean statement quantifies over positive dimensions. The two metric inequalities express bi-Lipschitzness onto the image. An open partial homeomorphism supplies the open source and target, and both directions must be smooth there.
 
 The pinned local checker accepted the translation for human review. Both pushes to the submission fork failed before a pull request could be opened. [Checked source](statement-snapshot.lean) · [Local verdict](verdict.json)
+
+The R01C attempt stopped at the Desk lease request after two HTTP 429 responses. [Submission handover](../../handovers/round-01c-handover.md)
