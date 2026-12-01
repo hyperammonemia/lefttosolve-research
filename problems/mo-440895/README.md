@@ -1,1 +1,7 @@
-Formalize a bi-Lipschitz map on the closed unit ball with prescribed boundary values and a smooth diffeomorphic restriction on a nonempty open subset. See [source](https://mathoverflow.net/questions/440895) and the round specification for the quantifiers. Awaiting environment setup.
+# Bi-Lipschitz mappings
+
+Piotr Hajłasz asks whether a bi-Lipschitz map on a closed Euclidean ball admits a bi-Lipschitz replacement with the same boundary values and a smooth diffeomorphic restriction on some nonempty open subset of the interior. [MathOverflow 440895](https://mathoverflow.net/questions/440895)
+
+The Lean statement quantifies over positive dimensions. The two metric inequalities express bi-Lipschitzness onto the image. An open partial homeomorphism supplies the open source and target, and both directions must be smooth there.
+
+The pinned local checker accepted the translation for human review. Both pushes to the submission fork failed before a pull request could be opened. [Checked source](statement-snapshot.lean) · [Local verdict](verdict.json)

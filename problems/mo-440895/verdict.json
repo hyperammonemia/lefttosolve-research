@@ -1,0 +1,15 @@
+{
+  "file": "statements/mo-440895.lean",
+  "type": "statement",
+  "problem": "mo-440895",
+  "module": "OMAStatements.S_mo_440895",
+  "ok": true,
+  "kind": "statement",
+  "polarity": "proof",
+  "theorem": "OMA.S_mo_440895.main",
+  "imports": "Mathlib",
+  "errors": [],
+  "target": "",
+  "verdict": "accepted",
+  "reason": "the statement compiles; it now needs a human review of the translation"
+}

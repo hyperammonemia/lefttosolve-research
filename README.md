@@ -1,3 +1,3 @@
-﻿# Left to Solve research archive
+# Left to Solve research archive
 
-Round 1 investigates the [bi-Lipschitz mappings question](https://mathoverflow.net/questions/440895). See [current status](HANDOFF_STATE.md) and [work order](specs/round-01-mo-440895.md).
+The Lean statement for MathOverflow 440895 passed the pinned local checker. GitHub rejected both pushes to the submission fork. The archive includes the checked source and verdict. [Problem record](problems/mo-440895/README.md) · [R01B handover](handovers/round-01b-handover.md) · [Original work order](specs/round-01-mo-440895.md)
