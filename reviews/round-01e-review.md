@@ -1,0 +1,3 @@
+# R01E review of MathOverflow 440895
+
+The earlier submission recorded HTTP 422 for fork ref creation and HTTP 404 on readback. The subsequent read-only investigation found no conflicting branch prefix, listed ruleset, archive flag, or missing repository push permission. Those observations narrow the diagnosis without identifying GitHub’s internal cause. The accepted 1,245-byte statement remains parked pending an independently verified change in fork write availability. R02 rechecked its SHA-256 and performed no fork writes. [R01E write and readback record](../handovers/round-01e-handover.md) · [Preserved statement and verdict](../problems/mo-440895/README.md)

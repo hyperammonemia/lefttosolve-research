@@ -1,0 +1,3 @@
+# R02 scope and acceptance
+
+Compare Finch v3 with the statement and all 233 proof lines for PR #66396. Establish which source covers each quantifier, sign, domain and reciprocal shift. Verify the merged blobs, run a local Lean type guard and inspect the solution’s axioms using the pinned cache. Check the Review form, parser, existing reports and the agent-specific posting rule. Publish the independent audit, draft and handover in this archive. Upstream communication belongs to a separate owner decision. Preserve the accepted MathOverflow 440895 assets and avoid fork writes. [Audit and Review draft](../reviews/arxiv-2503.00579-audit.md) · [Handover](../handovers/round-02-handover.md)
