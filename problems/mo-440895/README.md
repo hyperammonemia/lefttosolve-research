@@ -1,0 +1,1 @@
+Formalize a bi-Lipschitz map on the closed unit ball with prescribed boundary values and a smooth diffeomorphic restriction on a nonempty open subset. See [source](https://mathoverflow.net/questions/440895) and the round specification for the quantifiers. Awaiting environment setup.

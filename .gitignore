@@ -1,0 +1,7 @@
+*.log
+.oma/
+.lake/
+.exhausted_shutdown
+.env
+*.pem
+*.key
